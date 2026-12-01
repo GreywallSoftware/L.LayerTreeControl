@@ -287,7 +287,7 @@ function TreeLeafUI(layerManager, renderLegends) {
   var addLabel = function (title, container) {
     var label = L.DomUtil.create('label', 'tree-label', container);
     var labelText = L.DomUtil.create('span', '', label);
-    labelText.innerHTML = title;
+    labelText.textContent = title;
   };
 
   var addLegend = function (legendInfo, container, level) {
@@ -303,7 +303,7 @@ function TreeLeafUI(layerManager, renderLegends) {
 
       if (showLabel) {
         var label = L.DomUtil.create('span', 'legend-label', content);
-        label.innerHTML = legend.label;
+        label.textContent = legend.label;
       }
     }
     // display multiple legends in new row
